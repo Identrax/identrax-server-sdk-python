@@ -7,7 +7,7 @@ import unittest
 from identrax import ed25519_verify, nin_hash, sha256_hex, verify_webhook_signature
 
 VECTORS = json.loads(
-    (pathlib.Path(__file__).parent / "../fixtures/crypto_vectors.json")
+    (pathlib.Path(__file__).parent / "../../../api-spec/examples/crypto_vectors.json")
     .resolve()
     .read_text()
 )
