@@ -1,0 +1,13 @@
+[project]
+name = "identrax"
+version = "0.1.0"
+description = "Identrax v2 server-side SDK: org client, webhook signature verification, and Ed25519 verifiers for the canonical /v2 formats."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["cryptography>=42"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
